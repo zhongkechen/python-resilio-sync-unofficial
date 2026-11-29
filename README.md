@@ -15,6 +15,9 @@ pip install .
 
 ## Usage
 
+Find connection options, command arguments and Python methods in the
+[command reference](docs/commands.md).
+
 As a command line tool
 ```
 $ rsl --help
